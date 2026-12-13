@@ -1,88 +1,74 @@
-<div align="center">
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:2563EB,100:06B6D4&height=220&section=header&text=FRONTEND%20DEVELOPMENT&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DESIGN%20%E2%80%A2%20DEVELOP%20%E2%80%A2%20CREATE&descSize=16&descAlignY=60" />Frontend Web Development
+Build Modern • Responsive • Professional Websites
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Welcome+to+my+Frontend+Learning+Hub;Create+Beautiful+Responsive+Interfaces;Learn+HTML5+%26+Modern+CSS;Explore+Bootstrap+%26+Tailwind+CSS;Turn+Ideas+into+Web+Experiences" alt="Animated frontend development introduction" /><p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+</p><p>
+  <img src="https://img.shields.io/badge/Focus-Frontend%20Development-2563EB?style=flat-square" alt="Frontend development" />
+  <img src="https://img.shields.io/badge/Design-Responsive-06B6D4?style=flat-square" alt="Responsive design" />
+  <img src="https://img.shields.io/badge/Code-Clean%20%26%20Maintainable-16A34A?style=flat-square" alt="Clean code" />
+</p></div>Welcome! This repository is a practical learning hub for frontend development, from writing semantic HTML to building responsive interfaces with modern CSS frameworks.
 
-<img src="assets/hero.svg" width="100%" alt="Frontend Web Development" />
+🧭 Quick Navigation
+Learn	Explore	Build & Improve
+HTML5 · CSS3	Bootstrap · Tailwind	Responsive Design · Projects
+Technology Stack	UI Components · Accessibility	Roadmap · Resources
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 
-**Welcome!** This repository is a practical learning hub for frontend development, from writing semantic HTML to building responsive interfaces with modern CSS frameworks.
-
-</div>
-
-## 🧭 Quick Navigation
-
-| Learn | Explore | Build & Improve |
-|:---:|:---:|:---:|
-| [HTML5](#html) · [CSS3](#css) | [Bootstrap](#bootstrap) · [Tailwind](#tailwind) | [Responsive Design](#responsive) · [Projects](#projects) |
-| [Technology Stack](#stack) | [UI Components](#ui) · [Accessibility](#a11y) | [Roadmap](#roadmap) · [Resources](#resources) |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 📌 About Frontend Development
-
+📌 About Frontend Development
 Frontend development is the process of creating the visual and interactive parts of websites and web applications.
 
 This repository focuses on learning and understanding essential frontend technologies:
-
-- **HTML5** – Website structure and semantic elements.
-- **CSS3** – Styling, layouts, animations, and responsive design.
-- **Bootstrap 5** – Ready-to-use components and responsive utilities.
-- **Tailwind CSS** – Utility-first styling and custom UI development.
-- **JavaScript** – Website functionality and user interactions.
-
+- HTML5 – Website structure and semantic elements.
+- CSS3 – Styling, layouts, animations, and responsive design.
+- Bootstrap 5 – Ready-to-use components and responsive utilities.
+- Tailwind CSS – Utility-first styling and custom UI development.
+- JavaScript – Website functionality and user interactions.
 The main objective is to understand how these technologies work together to create modern, responsive, accessible, and user-friendly websites.
+✨ Key Features
+- Semantic HTML5 structure.
+- Modern CSS styling and layouts.
+- Responsive and mobile-first design.
+- Flexbox and CSS Grid.
+- Bootstrap components and utilities.
+- Tailwind CSS utility classes.
+- Reusable UI components.
+- Interactive hover effects and animations.
+- Accessible forms and navigation.
+- Clean and maintainable code.
+- Performance and SEO fundamentals.
+🛠️ Technology Stack
+<div align="center">Technology	Main Purpose
+HTML5	Structure and content
+CSS3	Styling and layouts
+Bootstrap 5	Responsive UI components
+Tailwind CSS	Utility-first styling
+JavaScript	Interactivity and functionality
+Git	Version control
+GitHub	Code hosting
+VS Code	Development environment
 
-## ✨ Key Features
 
-| | |
-|---|---|
-| Semantic HTML5 structure | Modern CSS styling and layouts |
-| Responsive and mobile-first design | Flexbox and CSS Grid |
-| Bootstrap components and utilities | Tailwind CSS utility classes |
-| Reusable UI components | Interactive hover effects and animations |
-| Accessible forms and navigation | Clean and maintainable code |
-| Performance and SEO fundamentals | |
+</div><p align="center"><img src="https://img.shields.io/badge/LEARN-HTML5-2563EB?style=for-the-badge" alt="Section divider" /></p>🌐 1. HTML5 – Structure of the Web
+HTML stands for HyperText Markup Language.
 
-<a id="stack"></a>
+It defines the structure and meaning of web content. HTML provides elements for headings, paragraphs, images, links, forms, tables, and page sections.
+Main HTML Elements
+Element	Purpose
+<header>	Page or section header
+<nav>	Navigation links
+<main>	Main page content
+<section>	Related content section
+<article>	Independent content
+<aside>	Supporting content
+<footer>	Footer information
+<form>	User input form
 
-## 🛠️ Technology Stack
 
-| Technology | Main Purpose |
-|---|---|
-| HTML5 | Structure and content |
-| CSS3 | Styling and layouts |
-| Bootstrap 5 | Responsive UI components |
-| Tailwind CSS | Utility-first styling |
-| JavaScript | Interactivity and functionality |
-| Git | Version control |
-| GitHub | Code hosting |
-| VS Code | Development environment |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-<a id="html"></a>
-
-## 🌐 1. HTML5 – Structure of the Web
-
-**HTML** stands for HyperText Markup Language. It defines the structure and meaning of web content. HTML provides elements for headings, paragraphs, images, links, forms, tables, and page sections.
-
-| Element | Purpose |
-|---|---|
-| `<header>` | Page or section header |
-| `<nav>` | Navigation links |
-| `<main>` | Main page content |
-| `<section>` | Related content section |
-| `<article>` | Independent content |
-| `<aside>` | Supporting content |
-| `<footer>` | Footer information |
-| `<form>` | User input form |
-
-<details>
-<summary><b>Basic HTML structure</b> (click to open)</summary>
-
-```html
+Basic HTML Structure
 <!DOCTYPE html>
 <html lang="en">
 
@@ -126,19 +112,29 @@ The main objective is to understand how these technologies work together to crea
 
 </body>
 </html>
-```
+Important HTML Concepts
+- HTML Elements and Attributes.
+- Headings and Paragraphs.
+- Links and Images.
+- Lists and Tables.
+- Forms and Input Types.
+- Semantic HTML.
+- HTML5 Media Elements.
+- SEO Metadata.
+<p align="center"><img src="https://img.shields.io/badge/LEARN-CSS3-06B6D4?style=for-the-badge" alt="Section divider" /></p>🎨 2. CSS3 – Website Styling
+CSS stands for Cascading Style Sheets.
 
-</details>
-
-**Important concepts:** HTML elements and attributes, headings and paragraphs, links and images, lists and tables, forms and input types, semantic HTML, HTML5 media elements, SEO metadata.
-
-<a id="css"></a>
-
-## 🎨 2. CSS3 – Website Styling
-
-**CSS** stands for Cascading Style Sheets. It controls how HTML elements look and behave visually: colors and backgrounds, typography and fonts, margins and padding, borders and shadows, Flexbox and Grid layouts, hover effects, animations and transitions, and responsive layouts.
-
-```css
+CSS controls how HTML elements look and behave visually.
+CSS Responsibilities
+- Colors and backgrounds.
+- Typography and fonts.
+- Margins and padding.
+- Borders and shadows.
+- Flexbox and Grid layouts.
+- Hover effects.
+- Animations and transitions.
+- Responsive layouts.
+Basic CSS Example
 * {
     margin: 0;
     padding: 0;
@@ -162,32 +158,21 @@ body {
     font-weight: bold;
     text-align: center;
 }
-```
-
-**Flexbox** – one-dimensional layouts
-
-```css
+CSS Layout Systems
+Flexbox – One-dimensional layouts
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 20px;
 }
-```
-
-**CSS Grid** – two-dimensional layouts
-
-```css
+CSS Grid – Two-dimensional layouts
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
-```
-
-**CSS animation**
-
-```css
+CSS Animation
 .button {
     background: #2563eb;
     color: white;
@@ -200,11 +185,7 @@ body {
     background: #1d4ed8;
     transform: translateY(-3px);
 }
-```
-
-**Responsive CSS**
-
-```css
+Responsive CSS
 .container {
     width: 90%;
     margin: auto;
@@ -216,47 +197,44 @@ body {
         padding: 15px;
     }
 }
-```
-
-**Important concepts:** selectors and specificity, box model, display and position, Flexbox and Grid, pseudo classes and elements, transitions and animations, media queries, CSS variables, responsive design.
-
-<img src="assets/divider.svg" width="100%" alt="" />
-<a id="bootstrap"></a>
-
-## 🅱️ 3. Bootstrap 5 – Responsive Framework
-
+Important CSS Concepts
+- Selectors and Specificity.
+- Box Model.
+- Display and Position.
+- Flexbox and Grid.
+- Pseudo Classes and Elements.
+- Transitions and Animations.
+- Media Queries.
+- CSS Variables.
+- Responsive Design.
+<p align="center"><img src="https://img.shields.io/badge/LEARN-Bootstrap-7952B3?style=for-the-badge" alt="Section divider" /></p>🅱️ 3. Bootstrap 5 – Responsive Framework
 Bootstrap is a frontend toolkit that helps developers create responsive websites using ready-made components, layouts, and utility classes.
-
-**Features:** responsive grid system, containers and rows, navigation bars, buttons and cards, forms and inputs, modals and dropdowns, alerts and badges, spacing utilities, responsive breakpoints.
-
-**Installation** – add Bootstrap CSS inside the HTML `<head>`:
-
-```html
+Bootstrap Features
+- Responsive Grid System.
+- Containers and Rows.
+- Navigation Bars.
+- Buttons and Cards.
+- Forms and Inputs.
+- Modals and Dropdowns.
+- Alerts and Badges.
+- Spacing Utilities.
+- Responsive Breakpoints.
+Bootstrap Installation
+Add Bootstrap CSS inside the HTML <head>:
 <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
     rel="stylesheet"
 >
-```
-
 Add the JavaScript bundle before the closing body tag when interactive components are needed:
-
-```html
 <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
 ></script>
-```
-
-<details>
-<summary><b>Container, grid, button and card examples</b></summary>
-
-```html
+Bootstrap Container
 <div class="container">
     <h1>Welcome to Bootstrap</h1>
     <p>Build responsive web layouts.</p>
 </div>
-```
-
-```html
+Bootstrap Grid System
 <div class="container">
 
     <div class="row g-4">
@@ -282,15 +260,11 @@ Add the JavaScript bundle before the closing body tag when interactive component
     </div>
 
 </div>
-```
-
-```html
+Bootstrap Button
 <button class="btn btn-primary">
     Get Started
 </button>
-```
-
-```html
+Bootstrap Card
 <div class="card">
 
     <img
@@ -314,36 +288,26 @@ Add the JavaScript bundle before the closing body tag when interactive component
     </div>
 
 </div>
-```
+<p align="center"><img src="https://img.shields.io/badge/LEARN-Tailwind-06B6D4?style=for-the-badge" alt="Section divider" /></p>🌊 4. Tailwind CSS – Utility-First Framework
+Tailwind CSS is a utility-first CSS framework that allows developers to style HTML elements directly using predefined utility classes.
 
-</details>
-
-<a id="tailwind"></a>
-
-## 🌊 4. Tailwind CSS – Utility-First Framework
-
-Tailwind CSS is a utility-first CSS framework that allows developers to style HTML elements directly using predefined utility classes. It provides flexibility to create customized designs without writing separate CSS rules for every element.
-
-**Features:** utility-first styling, responsive design classes, hover and focus variants, flexible layouts, custom colors and spacing, typography utilities, responsive breakpoints, custom design systems.
-
-**Installation** – for a Vite-based project, install Tailwind CSS and its Vite plugin:
-
-```bash
+It provides flexibility to create customized designs without writing separate CSS rules for every element.
+Tailwind Features
+- Utility-first styling.
+- Responsive design classes.
+- Hover and focus variants.
+- Flexible layouts.
+- Custom colors and spacing.
+- Typography utilities.
+- Responsive breakpoints.
+- Custom design systems.
+Installation
+For a Vite-based project, install Tailwind CSS and its Vite plugin:
 npm install tailwindcss @tailwindcss/vite
-```
-
 Add Tailwind to your Vite configuration and import it in your CSS:
-
-```css
 @import "tailwindcss";
-```
-
 Refer to the official documentation for the complete setup.
-
-<details>
-<summary><b>Button, card and responsive examples</b></summary>
-
-```html
+Tailwind Button
 <button class="
     rounded-lg
     bg-blue-600
@@ -356,9 +320,7 @@ Refer to the official documentation for the complete setup.
 ">
     Get Started
 </button>
-```
-
-```html
+Tailwind Card
 <div class="
     max-w-sm
     rounded-xl
@@ -387,9 +349,7 @@ Refer to the official documentation for the complete setup.
     </button>
 
 </div>
-```
-
-```html
+Responsive Tailwind Classes
 <div class="
     grid
     grid-cols-1
@@ -399,49 +359,37 @@ Refer to the official documentation for the complete setup.
 ">
     <!-- Cards -->
 </div>
-```
-
-</details>
-
-## ⚖️ 5. Bootstrap vs Tailwind CSS
-
+⚖️ 5. Bootstrap vs Tailwind CSS
 Both frameworks help developers build modern interfaces, but their styling approaches are different.
+Feature	Bootstrap	Tailwind CSS
+Approach	Component-based toolkit	Utility-first
+Components	Ready-made components	Build custom components
+Styling	Predefined classes	Utility classes
+Customization	Theme customization	Highly flexible
+Responsive Design	Grid and utilities	Responsive variants
+Learning	Beginner-friendly	Requires class familiarity
+Best For	Standard UI development	Custom UI development
 
-| Feature | Bootstrap | Tailwind CSS |
-|---|---|---|
-| Approach | Component-based toolkit | Utility-first |
-| Components | Ready-made components | Build custom components |
-| Styling | Predefined classes | Utility classes |
-| Customization | Theme customization | Highly flexible |
-| Responsive Design | Grid and utilities | Responsive variants |
-| Learning | Beginner-friendly | Requires class familiarity |
-| Best For | Standard UI development | Custom UI development |
 
-```html
-<!-- Bootstrap -->
+Bootstrap Example
 <button class="btn btn-primary">
     Submit
 </button>
-
-<!-- Tailwind -->
+Tailwind Example
 <button class="rounded-lg bg-blue-600 px-5 py-3 text-white">
     Submit
 </button>
-```
-
-> [!TIP]
-> Choose the styling approach that best fits your project. Avoid using multiple frameworks for the same styling responsibilities without a clear plan.
-
-<img src="assets/divider.svg" width="100%" alt="" />
-<a id="responsive"></a>
-
-## 📱 6. Responsive Web Design
-
-Responsive web design ensures that websites work properly across different screen sizes and devices: mobile phones, tablets, laptops, desktop computers, and large displays.
-
-**Mobile-first design:** start with a simple mobile layout and progressively improve it for larger screens.
-
-```css
+Development Tip: Choose the styling approach that best fits your project. Avoid using multiple frameworks for the same styling responsibilities without a clear plan.
+📱 6. Responsive Web Design
+Responsive web design ensures that websites work properly across different screen sizes and devices.
+Common Screen Categories
+- Mobile Phones.
+- Tablets.
+- Laptops.
+- Desktop Computers.
+- Large Displays.
+Mobile-First Design
+Start with a simple mobile layout and progressively improve it for larger screens.
 .container {
     width: 100%;
     padding: 15px;
@@ -459,26 +407,28 @@ Responsive web design ensures that websites work properly across different scree
         max-width: 1200px;
     }
 }
-```
-
-**Best practices**
-
+Responsive Design Best Practices
 - Use flexible widths.
 - Avoid unnecessary fixed dimensions.
 - Use responsive images.
 - Maintain readable typography.
 - Test navigation on mobile.
 - Check layouts at multiple screen sizes.
-
-<a id="ui"></a>
-
-## 🧩 7. UI Components & Design System
-
+🧩 7. UI Components & Design System
 Reusable components help maintain consistent design across a website.
-
-`Navbar` `Hero Section` `Buttons` `Cards` `Badges` `Forms` `Dropdowns` `Modals` `Alerts` `Pricing Sections` `Footer`
-
-```html
+Common UI Components
+Navbar
+Hero Section
+Buttons
+Cards
+Badges
+Forms
+Dropdowns
+Modals
+Alerts
+Pricing Sections
+Footer
+Example Reusable Card
 <article class="card">
 
     <div class="card-content">
@@ -498,16 +448,17 @@ Reusable components help maintain consistent design across a website.
     </div>
 
 </article>
-```
-
-**Design system essentials:** primary and secondary colors, typography hierarchy, consistent spacing, border radius, shadows, button styles, responsive breakpoints.
-
-<a id="a11y"></a>
-
-## ♿ 8. Accessibility
-
+Design System Essentials
+- Primary and secondary colors.
+- Typography hierarchy.
+- Consistent spacing.
+- Border radius.
+- Shadows.
+- Button styles.
+- Responsive breakpoints.
+♿ 8. Accessibility
 Accessible websites are easier to use for people with different abilities and interaction needs.
-
+Important Practices
 - Use semantic HTML elements.
 - Add meaningful image alt text.
 - Provide labels for form fields.
@@ -515,8 +466,7 @@ Accessible websites are easier to use for people with different abilities and in
 - Support keyboard navigation.
 - Keep visible focus indicators.
 - Use descriptive link text.
-
-```html
+Accessible Form Example
 <form>
 
     <label for="email">
@@ -536,14 +486,9 @@ Accessible websites are easier to use for people with different abilities and in
     </button>
 
 </form>
-```
-
-## ⚡ 9. Website Performance & SEO
-
+⚡ 9. Website Performance & SEO
 A professional frontend website should focus on performance, search visibility, and user experience.
-
-**Performance optimization**
-
+Performance Optimization
 - Compress images.
 - Use WebP or AVIF where appropriate.
 - Minimize unnecessary CSS.
@@ -551,23 +496,17 @@ A professional frontend website should focus on performance, search visibility, 
 - Use lazy loading for non-critical images.
 - Avoid unnecessary JavaScript.
 - Optimize font loading.
-
-**SEO fundamentals** – use meaningful page titles, a meta description, and descriptive headings and links.
-
-```html
+SEO Fundamentals
+Use meaningful page titles:
 <title>Professional Frontend Website</title>
-
+Add a meta description:
 <meta
     name="description"
     content="Explore modern frontend development using HTML, CSS, Bootstrap and Tailwind CSS."
 >
-```
-
-## 🏗️ 10. Recommended Project Structure
-
+Use descriptive headings and links.
+🏗️ 10. Recommended Project Structure
 A well-organized frontend project is easier to maintain and expand.
-
-```text
 frontend-project/
 │
 ├── index.html
@@ -595,139 +534,151 @@ frontend-project/
 │
 ├── .gitignore
 └── README.md
-```
-
 The structure can be adapted depending on whether the project uses plain HTML, Bootstrap, Tailwind, or a build tool such as Vite.
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 🚀 11. Getting Started
-
-Install Visual Studio Code, Google Chrome or another modern browser, Git, and Node.js with npm (for build-tool workflows).
-
-```bash
-# Check your installations
+🚀 11. Getting Started
+Requirements
+Install the following tools:
+- Visual Studio Code.
+- Google Chrome or another modern browser.
+- Git.
+- Node.js and npm (for build-tool workflows).
+Check your installations:
 node --version
 npm --version
 git --version
-
-# Clone, open the folder, open VS Code
+Clone Repository
 git clone <YOUR_REPOSITORY_URL>
+Open Project
 cd <PROJECT_FOLDER>
+Open in VS Code
 code .
-```
+Run the Website
+For a basic HTML and CSS project, open index.html in your browser or use a local development server.
 
-For a basic HTML and CSS project, open `index.html` in your browser or use a local development server. For projects using Tailwind or other build tools, follow the relevant setup and development commands.
-
-## 🧪 12. Development Workflow
-
-```mermaid
-flowchart LR
-    A[Understand requirements] --> B[Plan page structure] --> C[Write HTML] --> D[Design with CSS]
-    D --> E[Add Bootstrap / Tailwind] --> F[Add JavaScript] --> G[Make responsive]
-    G --> H[Check accessibility] --> I[Optimize performance] --> J[Test] --> K[Deploy]
-```
-
-## 🌿 13. Git & GitHub Workflow
-
+For projects using Tailwind or other build tools, follow the relevant setup and development commands.
+🧪 12. Development Workflow
+Follow a structured workflow when building frontend websites.
+       Understand Requirements
+                 ↓
+         Plan Page Structure
+                 ↓
+            Write HTML
+                 ↓
+          Design with CSS
+                 ↓
+       Add Bootstrap / Tailwind
+                 ↓
+        Add JavaScript Features
+                 ↓
+         Make Responsive
+                 ↓
+       Check Accessibility
+                 ↓
+        Optimize Performance
+                 ↓
+          Test the Website
+                 ↓
+          Deploy Project
+🌿 13. Git & GitHub Workflow
 Git helps track changes and GitHub makes it easier to manage and share your projects.
-
-```bash
-git init                      # Initialize Git
-git status                    # Check changes
-git add .                     # Add files
+Initialize Git
+git init
+Check Changes
+git status
+Add Files
+git add .
+Commit Changes
 git commit -m "Add frontend development files"
+Connect GitHub Repository
 git remote add origin <YOUR_REPOSITORY_URL>
-git push -u origin main       # Push to GitHub
-```
-
-**Recommended commit messages**
-
-```text
+Push to GitHub
+git push -u origin main
+Recommended Commit Messages
 feat: add responsive navbar
 fix: correct mobile layout
 style: improve website design
 docs: update README
 refactor: organize project files
 perf: optimize website images
-```
-
-## 🧹 14. Code Quality Checklist
-
-**HTML**
+🧹 14. Code Quality Checklist
+Before completing a frontend project, review these points.
+HTML
 - [ ] Semantic elements are used correctly.
 - [ ] Images have appropriate alt attributes.
 - [ ] Forms include labels.
 - [ ] Headings follow a logical hierarchy.
 - [ ] Links have meaningful descriptions.
-
-**CSS**
+CSS
 - [ ] Consistent naming conventions.
 - [ ] Reusable styling.
 - [ ] Responsive layouts.
 - [ ] Consistent spacing and typography.
 - [ ] Hover and focus states.
 - [ ] No unnecessary duplicate rules.
-
-**Bootstrap & Tailwind**
+Bootstrap & Tailwind
 - [ ] Framework classes are used correctly.
 - [ ] Responsive utilities are tested.
 - [ ] Custom styling is organized.
 - [ ] Dependencies are configured correctly.
 - [ ] Production builds are tested.
-
-**Final review**
+Final Review
 - [ ] Test on desktop and mobile.
 - [ ] Check browser compatibility.
 - [ ] Optimize images and assets.
 - [ ] Verify navigation and forms.
 - [ ] Update project documentation.
+🗺️ 15. Frontend Development Roadmap
+          HTML Fundamentals
+                  ↓
+             CSS Basics
+                  ↓
+       Flexbox & CSS Grid
+                  ↓
+         Responsive Design
+                  ↓
+          Bootstrap 5
+                  ↓
+          Tailwind CSS
+                  ↓
+         JavaScript Basics
+                  ↓
+          DOM & Events
+                  ↓
+            APIs & Fetch
+                  ↓
+           React.js
+                  ↓
+        Real-World Projects
+                  ↓
+        Advanced Frontend
+💡 16. Practice Projects
+Build practical projects to strengthen your frontend development skills.
+No.	Project	Technologies
+01	Personal Portfolio	HTML, CSS
+02	Responsive Landing Page	HTML, CSS
+03	Product Cards	CSS, Bootstrap
+04	Login & Registration Page	HTML, CSS
+05	Admin Dashboard	Bootstrap
+06	Responsive Website	Tailwind CSS
+07	Quiz Application	HTML, CSS, JS
+08	Weather Application	HTML, CSS, JS, API
+09	E-commerce UI	HTML, CSS, JavaScript
+10	React Website	React.js
 
-<img src="assets/divider.svg" width="100%" alt="" />
-<a id="roadmap"></a>
 
-## 🗺️ 15. Frontend Development Roadmap
+📚 17. Learning Resources
+Official documentation and learning platforms:
+Resource	Documentation
+HTML	MDN HTML
+CSS	MDN CSS
+JavaScript	MDN JavaScript
+Bootstrap	Bootstrap Docs
+Tailwind CSS	Tailwind Docs
+Git	Git Documentation
+GitHub	GitHub Docs
 
-```mermaid
-flowchart TD
-    A[HTML fundamentals] --> B[CSS basics] --> C[Flexbox and Grid] --> D[Responsive design]
-    D --> E[Bootstrap 5] --> F[Tailwind CSS] --> G[JavaScript basics] --> H[DOM and events]
-    H --> I[APIs and Fetch] --> J[React.js] --> K[Real-world projects] --> L[Advanced frontend]
-```
 
-<a id="projects"></a>
-
-## 💡 16. Practice Projects
-
-| No. | Project | Technologies |
-|:---:|---|---|
-| 01 | Personal Portfolio | HTML, CSS |
-| 02 | Responsive Landing Page | HTML, CSS |
-| 03 | Product Cards | CSS, Bootstrap |
-| 04 | Login & Registration Page | HTML, CSS |
-| 05 | Admin Dashboard | Bootstrap |
-| 06 | Responsive Website | Tailwind CSS |
-| 07 | Quiz Application | HTML, CSS, JS |
-| 08 | Weather Application | HTML, CSS, JS, API |
-| 09 | E-commerce UI | HTML, CSS, JavaScript |
-| 10 | React Website | React.js |
-
-<a id="resources"></a>
-
-## 📚 17. Learning Resources
-
-| Resource | Documentation |
-|---|---|
-| HTML | [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) |
-| CSS | [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) |
-| JavaScript | [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) |
-| Bootstrap | [Bootstrap Docs](https://getbootstrap.com/docs/) |
-| Tailwind CSS | [Tailwind Docs](https://tailwindcss.com/docs) |
-| Git | [Git Documentation](https://git-scm.com/doc) |
-| GitHub | [GitHub Docs](https://docs.github.com) |
-
-## 🤝 18. Best Practices
-
+🤝 18. Best Practices
 - Write clean and readable code.
 - Use semantic HTML.
 - Follow consistent CSS naming conventions.
@@ -739,9 +690,8 @@ flowchart TD
 - Keep project folders organized.
 - Test before deployment.
 - Update documentation regularly.
-
-## 🔮 19. Future Learning Goals
-
+🔮 19. Future Learning Goals
+My next development goals are:
 - Improve advanced CSS skills.
 - Master JavaScript fundamentals.
 - Build interactive web applications.
@@ -751,27 +701,19 @@ flowchart TD
 - Improve responsive design skills.
 - Build real-world frontend projects.
 - Learn modern development workflows.
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-<div align="center">
-
-## 👨‍💻 About the Author
-
-**Harshit Kunjadiya**<br>
+👨‍💻 About the Author
+<div align="center">Harshit Kunjadiya
 Frontend Developer | Web Development Learner
 
-<a href="https://github.com/harshit-kunjadiya-07"><img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 
-### ⭐ Support
-
-If you find this learning resource useful, give the repository a ⭐ star, share it with other developers, explore the examples, and suggest improvements.
-
-**🚀 Learn • Design • Develop • Improve**<br>
+<a href="https://github.com/harshit-kunjadiya-07"> <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
+⭐ Support
+If you find this learning resource useful:
+- Give the repository a ⭐ Star.
+- Share it with other developers.
+- Explore and practice the examples.
+- Suggest improvements.
+<div align="center">🚀 Learn • Design • Develop • Improve
 Build clean. Think responsive. Create better web experiences.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1200&color=06B6D4&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Improving" alt="Animated closing message" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:06B6D4&height=130&section=footer" alt="" />
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1200&color=06B6D4&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Improving" alt="Animated closing message" /><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:06B6D4&height=130&section=footer" /></div>
